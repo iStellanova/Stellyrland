@@ -137,7 +137,7 @@ flowchart TD
   that can be toggled.)
 - **OS:** NixOS (Unstable) & macOS (Darwin)
 - **Package Manager:** Lix (Community-created Nix variant)
-- **WM:** Hyprland
+- **WM:** Umbriel
 - **Shell:** Zsh
 - **Editor:** Emacs
 - **Terminal:** Kitty
