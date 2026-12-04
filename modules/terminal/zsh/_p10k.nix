@@ -56,7 +56,6 @@ let
       "context"
       "nordvpn"
       "ranger"
-      "yazi"
       "nnn"
       "lf"
       "xplr"

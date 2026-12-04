@@ -5,6 +5,10 @@
       ref = "nixos-unstable";
     };
     pnix.url = "https://github.com/bunny-systems/pnix";
+    luciole = {
+      url = "https://github.com/noctalia-dev/luciole";
+      ref = "cachix";
+    };
     home-manager = {
       url = "https://github.com/nix-community/home-manager";
       ref = "master";

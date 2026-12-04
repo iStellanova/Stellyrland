@@ -7,7 +7,7 @@ in
 {
   programs.umbriel.settings.general.autostart = [
     "wpctl set-volume @DEFAULT_AUDIO_SOURCE@ 1.0"
-    "udiskie -a -s --file-manager nautilus"
+    "udiskie -a -s --file-manager luciole"
     "sleep 3 && protonvpn-app --start-minimized"
   ]
   ++ lib.optional (wallpaper.workshopId != "" && wallpaper.screenRoots != [ ]) wallpaperCommand;

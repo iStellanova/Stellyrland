@@ -26,7 +26,6 @@ in
           opacity = 0.85;
         }
         (floatRule "(zenity|xdg-desktop-portal|qalculate-gtk|org\\.pulseaudio\\.pavucontrol)")
-        (floatRule "(org\\.gnome\\.Sushi|sushi|org\\.gnome\\.NautilusPreviewer)")
         (floatRule "(Emulator)")
         (sizedFloatRule "(dev\\.noctalia\\.Noctalia)" [
           1020
@@ -50,7 +49,6 @@ in
           default_floating = true;
           opacity = 1.0;
         }
-        ((appRule "(org\\.gnome\\.Sushi|sushi|org\\.gnome\\.NautilusPreviewer)") // { opacity = 1.0; })
         ((appRule "(xdg-desktop-portal-gtk)") // { opacity = 1.0; })
         ((appRule "(kitty)") // { opacity = 1.0; })
         ((appRule "(sonora)") // { opacity = 1.0; })

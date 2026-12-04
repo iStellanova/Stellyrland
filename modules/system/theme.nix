@@ -45,7 +45,6 @@
             eza.enable = true;
             fzf.enable = true;
             btop.enable = true;
-            yazi.enable = true;
             zsh-syntax-highlighting.enable = true;
             cava.enable = true;
           };

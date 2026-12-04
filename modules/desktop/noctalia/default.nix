@@ -84,8 +84,8 @@
             community_palette = "Catppuccin Macchiato Sapphire";
             source = "community";
             templates = {
-              builtin_ids = [ "umbriel" ];
-              community_ids = [ "sonora" "neovim" "fastfetch" "obs" "lazygit" ];
+              builtin_ids = [ "umbriel" "luciole" ];
+              community_ids = [ "sonora" "neovim" "fastfetch" "obs" "lazygit" "luciole" ];
             };
           };
 

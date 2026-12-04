@@ -30,7 +30,6 @@
         # Dev / CLI Tools
         git
         emacs
-        yazi
 
         # Desktop Applications
         zen-browser

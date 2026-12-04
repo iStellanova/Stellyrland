@@ -171,6 +171,22 @@
         "hash": "sha256-1EucZyuO+EhI1OxoDvDJxL9dv7p+XvJdpcUV91kf5D8="
       }
     },
+    "luciole": {
+      "type": "github",
+      "host": "github.com",
+      "owner": "noctalia-dev",
+      "repo": "luciole",
+      "url": "https://github.com/noctalia-dev/luciole",
+      "rev": "be890a1fcc136f55942b5d1858969f525a1ad00d",
+      "ref": "cachix",
+      "hash": "sha256-FMj2asLRYZrfiwIvfs8rzbzq3gYwVNJGXQOADwxMkMk=",
+      "lastModified": 1796393438,
+      "fetch": {
+        "kind": "tarball",
+        "url": "https://github.com/noctalia-dev/luciole/archive/be890a1fcc136f55942b5d1858969f525a1ad00d.tar.gz",
+        "hash": "sha256-FMj2asLRYZrfiwIvfs8rzbzq3gYwVNJGXQOADwxMkMk="
+      }
+    },
     "mattpocock-skills": {
       "type": "github",
       "host": "github.com",

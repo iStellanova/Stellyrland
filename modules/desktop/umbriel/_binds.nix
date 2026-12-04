@@ -16,7 +16,7 @@ in
 {
   programs.umbriel.settings.keybinds = {
     "Mod+Q" = "spawn kitty";
-    "Mod+E" = "spawn nautilus --new-window";
+    "Mod+E" = "spawn luciole --new-window";
     "Mod+B" = "spawn zen-beta";
     "Mod+Shift+L" = "spawn noctalia msg lock";
     "Mod+C" = "window-close";

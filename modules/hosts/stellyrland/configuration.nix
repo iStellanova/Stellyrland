@@ -39,7 +39,8 @@
       pipewire-lowlatency
       catppuccin
       openrgb
-
+      luciole
+      
       # Boot & Hardware & Storage
       lanzaboote
       bootvine
@@ -63,7 +64,7 @@
       picard
 
       # Desktop Applications
-      nautilus
+      luciole
       zen-browser
       roblox
 

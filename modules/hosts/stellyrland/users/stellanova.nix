@@ -29,7 +29,7 @@
       mimeDefaultApps = {
         browser = [ "zen-beta.desktop" ];
         pdfViewer = [ "org.gnome.Evince.desktop" ];
-        fileManager = [ "org.gnome.Nautilus.desktop" ];
+        fileManager = [ "dev.noctalia.luciole.desktop" ];
         imageViewer = [ "imv.desktop" ];
         musicPlayer = [ "mpv.desktop" ];
         videoPlayer = [ "mpv.desktop" ];
@@ -51,11 +51,10 @@
         # Dev / CLI Tools
         git
         emacs
-        yazi
 
         # Desktop Applications
         zen-browser
-        nautilus
+        luciole
 
         # AV / Media
         cava
