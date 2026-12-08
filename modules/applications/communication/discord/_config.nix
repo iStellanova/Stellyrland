@@ -93,8 +93,6 @@
       showHiddenChannels = {
         enable = true;
         showMode = 0;
-        hideUnreads = true;
-        defaultAllowedUsersAndRolesDropdownState = true;
       };
       silentTyping = {
         enable = true;
