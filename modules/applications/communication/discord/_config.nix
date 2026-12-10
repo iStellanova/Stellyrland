@@ -1,22 +1,13 @@
 {
   enable = true;
-  discord.enable = false; # using vesktop below instead
-
-  vesktop = {
-    enable = true;
-    # Matches the previous pkgs.vesktop.override { withSystemVencord = false; }.
-    useSystemVencord = false;
-
-    settings = {
-      discordBranch = "stable";
-      minimizeToTray = false;
-      webRTCIPHandlingPolicy = "default_public_and_private_interfaces";
-      arRPC = true;
-      splashColor = "rgb(202, 211, 245)";
-      splashBackground = "rgb(24, 25, 38)";
+  discord = {
+    enable = false;
+    phoenix = {
+      enable = true;
+      sunbird.enable = false;
     };
   };
-
+    
   config = {
     autoUpdate = true;
     autoUpdateNotification = true;
