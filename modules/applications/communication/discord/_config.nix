@@ -4,10 +4,10 @@
     enable = false;
     phoenix = {
       enable = true;
-      sunbird.enable = false;
+      sunbird.enable = true;
     };
   };
-    
+
   config = {
     autoUpdate = true;
     autoUpdateNotification = true;
