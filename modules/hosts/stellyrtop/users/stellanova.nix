@@ -42,8 +42,6 @@
         # Productivity
         cloud-storage
 
-        # Communication
-        discord
       ];
     };
   };

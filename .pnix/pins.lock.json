@@ -290,25 +290,6 @@
         "hash": "sha256-oh4xtHfCTVc6IyfA0RgayvS1UaI9ZGmavv4vZ/erXPU="
       }
     },
-    "nixcord": {
-      "type": "github",
-      "host": "github.com",
-      "owner": "4evy",
-      "repo": "nixcord",
-      "url": "https://github.com/4evy/nixcord",
-      "rev": "cf6264e355c7f3aa6401264d5bfa984109f25beb",
-      "ref": "HEAD",
-      "hash": "sha256-J1HXWwM4dyEcT5tj/pOspqD3vExEEQKV1o+bAbdmQw8=",
-      "lastModified": 1796930400,
-      "follows": {
-        "nixpkgs": "nixpkgs"
-      },
-      "fetch": {
-        "kind": "tarball",
-        "url": "https://github.com/4evy/nixcord/archive/cf6264e355c7f3aa6401264d5bfa984109f25beb.tar.gz",
-        "hash": "sha256-J1HXWwM4dyEcT5tj/pOspqD3vExEEQKV1o+bAbdmQw8="
-      }
-    },
     "nixpkgs": {
       "type": "github",
       "host": "github.com",

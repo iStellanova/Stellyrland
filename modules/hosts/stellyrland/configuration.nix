@@ -73,9 +73,11 @@
       protonvpn
       psswdmgr
 
+      # Communication
+      discord
+
       # Persistence companions for Home Manager applications
       hermes-desktop
-      discord
 
       # Host Specific Config
       stellyrland-host

@@ -54,7 +54,7 @@ in
         ((appRule "(sonora)") // { opacity = 1.0; })
         ((appRule "(nvim)") // { opacity = 0.3; })
         ((appRule "(zen-.*)") // { opacity = 1.0; })
-        ((appRule "(vesktop)") // { opacity = 1.0; })
+        ((appRule "(discord)") // { opacity = 1.0; })
         ((appRule "(steam|steam_app_.*)") // { opacity = 1.0; })
         {
           match.title = "^notificationtoasts_.+_desktop$";

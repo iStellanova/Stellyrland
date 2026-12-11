@@ -33,7 +33,7 @@
         imageViewer = [ "imv.desktop" ];
         musicPlayer = [ "mpv.desktop" ];
         videoPlayer = [ "mpv.desktop" ];
-        discord = [ "com.discord.libdiscord.desktop" ];
+        discord = [ "discord.desktop" ];
       };
       catppuccin.gui = true;
       imports = with self.modules.homeManager; [
@@ -65,8 +65,6 @@
         # Productivity
         cloud-storage
 
-        # Communication
-        discord
       ];
     };
   };
