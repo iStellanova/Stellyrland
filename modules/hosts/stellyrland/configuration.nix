@@ -76,9 +76,6 @@
       # Communication
       discord
 
-      # Persistence companions for Home Manager applications
-      hermes-desktop
-
       # Host Specific Config
       stellyrland-host
       self.modules.nixos.stellyrland.stellanova

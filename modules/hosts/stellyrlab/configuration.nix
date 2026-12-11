@@ -23,7 +23,6 @@
       backup-host
       backup-sender
       binary-cache-server
-      hermes
       navidrome
       homepage
       self.modules.nixos.stellyrlab.stellanova

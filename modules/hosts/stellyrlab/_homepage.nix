@@ -11,13 +11,6 @@ _:
       {
         "Services" = [
           {
-            "Hermes" = {
-              href = "https://stellyrlab.tailb15b96.ts.net";
-              description = "Hermes Agent";
-              siteMonitor = "https://stellyrlab.tailb15b96.ts.net";
-            };
-          }
-          {
             "Navidrome" = {
               href = "http://stellyrlab.tailb15b96.ts.net:4533";
               description = "Music Server";

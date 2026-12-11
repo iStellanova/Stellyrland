@@ -20,6 +20,13 @@
       recipients = [ "stellanova" "stellyrlab" "stellyrland" "stellyrtop" ];
     };
 
+    security.nix-secrets.secrets.stellxie-github-auth = {
+      recipients = [ "stellanova" "stellyrlab" ];
+      owner = "stellanova";
+      mode = "0600";
+      path = "/run/secrets/stellxie-github-auth";
+    };
+
     home-manager.users.stellanova = {
       programs.ssh.settings.stellyrlab = {
         HostName = "stellyrlab.tailb15b96.ts.net";
@@ -34,7 +41,7 @@
         fastfetch
         git
         emacs
-        hermes
+        openclaw
         catppuccin
         fleet-build
       ];

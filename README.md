@@ -89,7 +89,7 @@ flowchart TD
 ├── flake.nix                 # Flake entry point and module tree loader
 ├── secrets/                  # Encrypted nix-secrets inputs
 ├── modules/                  # Feature modules
-│   ├── ai/                   # Hermes and personal AI configuration
+│   ├── ai/                   # OpenClaw and personal AI configuration
 │   ├── applications/         # User-facing applications, grouped by domain
 │   │   ├── communication/
 │   │   ├── development/

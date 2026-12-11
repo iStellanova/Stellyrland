@@ -70,7 +70,7 @@
         enable = true;
         paths = [
           "/srv/music"
-          "${host.homeDir}/.hermes"
+          "${host.homeDir}/.openclaw"
         ];
         repo = "/srv/backups/stellyrlab";
         mountpoint = "/srv/backups";
