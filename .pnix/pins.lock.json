@@ -8,18 +8,18 @@
       "owner": "wvhulle",
       "repo": "bootvine",
       "url": "https://codeberg.org/wvhulle/bootvine",
-      "rev": "2dfd6ae315cfd16e41f0bea9739a8ff2b21eff4c",
+      "rev": "30ba5be2463375023d332dd284a37e05d5b2b113",
       "ref": "HEAD",
-      "hash": "sha256-HubvHc1w8zbMakRR6mohXU1kLpFtcEHVD8ACxYkfV98=",
-      "lastModified": 1797414895,
+      "hash": "sha256-JKDqKtyzf3o9dSrBEPJ89GvzD9Ie4s2DB9eQtT6D1cc=",
+      "lastModified": 1797426583,
       "importable": true,
       "follows": {
         "nixpkgs": "nixpkgs"
       },
       "fetch": {
         "kind": "tarball",
-        "url": "https://codeberg.org/wvhulle/bootvine/archive/2dfd6ae315cfd16e41f0bea9739a8ff2b21eff4c.tar.gz",
-        "hash": "sha256-HubvHc1w8zbMakRR6mohXU1kLpFtcEHVD8ACxYkfV98="
+        "url": "https://codeberg.org/wvhulle/bootvine/archive/30ba5be2463375023d332dd284a37e05d5b2b113.tar.gz",
+        "hash": "sha256-JKDqKtyzf3o9dSrBEPJ89GvzD9Ie4s2DB9eQtT6D1cc="
       }
     },
     "cachyos-kernel": {
@@ -28,14 +28,14 @@
       "owner": "xddxdd",
       "repo": "nix-cachyos-kernel",
       "url": "https://github.com/xddxdd/nix-cachyos-kernel",
-      "rev": "2257cdc2ae2709a6eb4f4c1cb00519b80ee6a8b6",
+      "rev": "de6ee922814c9708c446f0f8849f4df16917463d",
       "ref": "release",
-      "hash": "sha256-o1H1L9sKcHxlTLM8GECD3ci7nsAMYrZZiK3UVTdt4iU=",
-      "lastModified": 1797409110,
+      "hash": "sha256-ZirLEj2iqVsiz/ZiS8iwB35htdojlofaQ7oFRF3Q1ik=",
+      "lastModified": 1797464665,
       "fetch": {
         "kind": "tarball",
-        "url": "https://github.com/xddxdd/nix-cachyos-kernel/archive/2257cdc2ae2709a6eb4f4c1cb00519b80ee6a8b6.tar.gz",
-        "hash": "sha256-o1H1L9sKcHxlTLM8GECD3ci7nsAMYrZZiK3UVTdt4iU="
+        "url": "https://github.com/xddxdd/nix-cachyos-kernel/archive/de6ee922814c9708c446f0f8849f4df16917463d.tar.gz",
+        "hash": "sha256-ZirLEj2iqVsiz/ZiS8iwB35htdojlofaQ7oFRF3Q1ik="
       }
     },
     "catppuccin": {
@@ -63,17 +63,17 @@
       "owner": "chaotic-cx",
       "repo": "nyx",
       "url": "https://github.com/chaotic-cx/nyx",
-      "rev": "b7aa557e34fb80feb2f745d180717d710d051246",
+      "rev": "4ed9408a13e986b14298fde73cbbb349a609e740",
       "ref": "nyxpkgs-unstable",
-      "hash": "sha256-aCni6OcYZNpdH2L1xZ1KqzqGacTh5+EssoJKMsrrACI=",
-      "lastModified": 1797269348,
+      "hash": "sha256-OQBH/nreLAL/YwO3zz3xxF2KZMHXGa2u7hvqoZcbPak=",
+      "lastModified": 1797442796,
       "follows": {
         "nixpkgs": "nixpkgs"
       },
       "fetch": {
         "kind": "tarball",
-        "url": "https://github.com/chaotic-cx/nyx/archive/b7aa557e34fb80feb2f745d180717d710d051246.tar.gz",
-        "hash": "sha256-aCni6OcYZNpdH2L1xZ1KqzqGacTh5+EssoJKMsrrACI="
+        "url": "https://github.com/chaotic-cx/nyx/archive/4ed9408a13e986b14298fde73cbbb349a609e740.tar.gz",
+        "hash": "sha256-OQBH/nreLAL/YwO3zz3xxF2KZMHXGa2u7hvqoZcbPak="
       }
     },
     "darwin": {
@@ -82,17 +82,17 @@
       "owner": "LnL7",
       "repo": "nix-darwin",
       "url": "https://github.com/LnL7/nix-darwin",
-      "rev": "ae70586711ad0be3f5a17b542809c9bc190f207a",
+      "rev": "6243c96409db44b509eb82bd0fefb04944c30bea",
       "ref": "HEAD",
-      "hash": "sha256-7KdsVYT/7OLM3q+UHeRBkc1SDps+5JZVy4s41kUjAI4=",
-      "lastModified": 1797294600,
+      "hash": "sha256-HVb6hf9ZKZqFM4t+FsRSGw7o5kDUiDBu3b0m8f62pRc=",
+      "lastModified": 1797468427,
       "follows": {
         "nixpkgs": "nixpkgs"
       },
       "fetch": {
         "kind": "tarball",
-        "url": "https://github.com/LnL7/nix-darwin/archive/ae70586711ad0be3f5a17b542809c9bc190f207a.tar.gz",
-        "hash": "sha256-7KdsVYT/7OLM3q+UHeRBkc1SDps+5JZVy4s41kUjAI4="
+        "url": "https://github.com/LnL7/nix-darwin/archive/6243c96409db44b509eb82bd0fefb04944c30bea.tar.gz",
+        "hash": "sha256-HVb6hf9ZKZqFM4t+FsRSGw7o5kDUiDBu3b0m8f62pRc="
       }
     },
     "disko": {
@@ -101,17 +101,17 @@
       "owner": "nix-community",
       "repo": "disko",
       "url": "https://github.com/nix-community/disko",
-      "rev": "6a4d8dfe4ae5803b9a16c7312cd37376afe2cdcb",
+      "rev": "a4a30114d91417e1cb2e211418eb8a952cbfd760",
       "ref": "HEAD",
-      "hash": "sha256-JmALrym7jFLg1smW4prFfy1QQRjbe61HKHvqlVOuNlk=",
-      "lastModified": 1797255597,
+      "hash": "sha256-VIwO+hqaTPucB9gInsZNw3VCpLr+irPc+nq6IVZhpAc=",
+      "lastModified": 1797487853,
       "follows": {
         "nixpkgs": "nixpkgs"
       },
       "fetch": {
         "kind": "tarball",
-        "url": "https://github.com/nix-community/disko/archive/6a4d8dfe4ae5803b9a16c7312cd37376afe2cdcb.tar.gz",
-        "hash": "sha256-JmALrym7jFLg1smW4prFfy1QQRjbe61HKHvqlVOuNlk="
+        "url": "https://github.com/nix-community/disko/archive/a4a30114d91417e1cb2e211418eb8a952cbfd760.tar.gz",
+        "hash": "sha256-VIwO+hqaTPucB9gInsZNw3VCpLr+irPc+nq6IVZhpAc="
       }
     },
     "home-manager": {
@@ -158,14 +158,14 @@
       "owner": "noctalia-dev",
       "repo": "luciole",
       "url": "https://github.com/noctalia-dev/luciole",
-      "rev": "d13ad929d1667dac562e657e38cfa02c03fdad35",
+      "rev": "284f6d1dfcbaad1f9a6a44ac4f2f0e4b1c6d99ea",
       "ref": "cachix",
-      "hash": "sha256-ujB5qyNpUVEitjD7uOpyvggXGQMEw/bHs8L7iGorIBQ=",
-      "lastModified": 1797357338,
+      "hash": "sha256-TfKjkZi1GoWGFcLOz9zyTIHilzwN0/C0A1QafXt2mTw=",
+      "lastModified": 1797438370,
       "fetch": {
         "kind": "tarball",
-        "url": "https://github.com/noctalia-dev/luciole/archive/d13ad929d1667dac562e657e38cfa02c03fdad35.tar.gz",
-        "hash": "sha256-ujB5qyNpUVEitjD7uOpyvggXGQMEw/bHs8L7iGorIBQ="
+        "url": "https://github.com/noctalia-dev/luciole/archive/284f6d1dfcbaad1f9a6a44ac4f2f0e4b1c6d99ea.tar.gz",
+        "hash": "sha256-TfKjkZi1GoWGFcLOz9zyTIHilzwN0/C0A1QafXt2mTw="
       }
     },
     "mattpocock-skills": {
@@ -293,14 +293,14 @@
       "owner": "nixos",
       "repo": "nixpkgs",
       "url": "https://github.com/nixos/nixpkgs",
-      "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
+      "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
       "ref": "nixos-unstable",
-      "hash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A=",
-      "lastModified": 1797189117,
+      "hash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM=",
+      "lastModified": 1797333387,
       "fetch": {
         "kind": "tarball",
-        "url": "https://github.com/nixos/nixpkgs/archive/39b5f66b5e5b20ccd09f8bb68dfb44126068fe94.tar.gz",
-        "hash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A="
+        "url": "https://github.com/nixos/nixpkgs/archive/0e38b80e89954d74990f056730ca713b6d95cdd6.tar.gz",
+        "hash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM="
       }
     },
     "nur": {
@@ -309,17 +309,17 @@
       "owner": "nix-community",
       "repo": "NUR",
       "url": "https://github.com/nix-community/NUR",
-      "rev": "cf8b128690115d198f7260426178383090844130",
+      "rev": "59661735f041965a325af990999f453855ef0619",
       "ref": "HEAD",
-      "hash": "sha256-hIznnPa2tDAHBqlMgcAcpuKQBwpMYqau0T4xqJSdrzM=",
-      "lastModified": 1797414988,
+      "hash": "sha256-KIEBZKX6IgqiTbOEk7hK8gK1d/ogSWVKqCsqbWfzxnw=",
+      "lastModified": 1797501110,
       "follows": {
         "nixpkgs": "nixpkgs"
       },
       "fetch": {
         "kind": "tarball",
-        "url": "https://github.com/nix-community/NUR/archive/cf8b128690115d198f7260426178383090844130.tar.gz",
-        "hash": "sha256-hIznnPa2tDAHBqlMgcAcpuKQBwpMYqau0T4xqJSdrzM="
+        "url": "https://github.com/nix-community/NUR/archive/59661735f041965a325af990999f453855ef0619.tar.gz",
+        "hash": "sha256-KIEBZKX6IgqiTbOEk7hK8gK1d/ogSWVKqCsqbWfzxnw="
       }
     },
     "pnix": {
@@ -380,17 +380,17 @@
       "owner": "sonorahq",
       "repo": "sonora",
       "url": "https://github.com/sonorahq/sonora",
-      "rev": "456f5df09a24521637c6b322bc4c9e8b269aaa18",
+      "rev": "70f95d20e925791927c3519a025f774d0585c697",
       "ref": "HEAD",
-      "hash": "sha256-YCyxIKXHf0TOFZDHHduNJ00ZHOK449D3h9fmtpzvRrg=",
-      "lastModified": 1797376064,
+      "hash": "sha256-LYIYNpv8XoZt40acgc6DvRjzABRkcBSdWixDxZNEwNU=",
+      "lastModified": 1797462453,
       "follows": {
         "nixpkgs": "nixpkgs"
       },
       "fetch": {
         "kind": "tarball",
-        "url": "https://github.com/sonorahq/sonora/archive/456f5df09a24521637c6b322bc4c9e8b269aaa18.tar.gz",
-        "hash": "sha256-YCyxIKXHf0TOFZDHHduNJ00ZHOK449D3h9fmtpzvRrg="
+        "url": "https://github.com/sonorahq/sonora/archive/70f95d20e925791927c3519a025f774d0585c697.tar.gz",
+        "hash": "sha256-LYIYNpv8XoZt40acgc6DvRjzABRkcBSdWixDxZNEwNU="
       }
     },
     "treefmt-nix": {
@@ -418,17 +418,17 @@
       "owner": "noctalia-dev",
       "repo": "umbriel",
       "url": "https://github.com/noctalia-dev/umbriel",
-      "rev": "cb1073bddc9d0f3043e954751c61514d3534ce17",
+      "rev": "af6474ef1d3181679aec00c10964e366bcab0e17",
       "ref": "HEAD",
-      "hash": "sha256-T5E6qexKamhDbnWgOfN/QK9RQA8lyuYC2ySdnDNzZLM=",
-      "lastModified": 1797387490,
+      "hash": "sha256-TMv9MYdqNAxDhLYw0RFa67ZrFOfGrTOy4OGuqY0iew0=",
+      "lastModified": 1797471185,
       "follows": {
         "nixpkgs": "nixpkgs"
       },
       "fetch": {
         "kind": "tarball",
-        "url": "https://github.com/noctalia-dev/umbriel/archive/cb1073bddc9d0f3043e954751c61514d3534ce17.tar.gz",
-        "hash": "sha256-T5E6qexKamhDbnWgOfN/QK9RQA8lyuYC2ySdnDNzZLM="
+        "url": "https://github.com/noctalia-dev/umbriel/archive/af6474ef1d3181679aec00c10964e366bcab0e17.tar.gz",
+        "hash": "sha256-TMv9MYdqNAxDhLYw0RFa67ZrFOfGrTOy4OGuqY0iew0="
       }
     },
     "zen-browser": {
