@@ -48,6 +48,7 @@
       preservation
 
       # Gaming
+      alt
       prism
       r2modman
       gamescope
