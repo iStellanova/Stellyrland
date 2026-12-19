@@ -40,6 +40,7 @@ in
           900
         ])
         ((appRule "(steam_app_.*|gamescope)") // { default_fullscreen = true; })
+        ((appRule "(steam_app_default)") // { confine_pointer = true; })
         {
           match.title = "^(File Operation Progress|Open File|Open Folder|Confirm File Replacing|Copying files|Moving files)$";
           default_floating = true;
