@@ -17,10 +17,13 @@
 
   boot.initrd.kernelModules = [
     "xhci_pci"
+    "xhci_pci_prom21"
     "usbhid"
     "hid_generic"
     "hid_apple"
     "evdev"
+    # encrypted_keys needs cbc(aes), which aesni_intel no longer supplies on Linux 7.4.
+    "aes"
     "aesni_intel"
     "xts"
     "cryptd"
