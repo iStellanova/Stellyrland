@@ -63,17 +63,17 @@
       "owner": "chaotic-cx",
       "repo": "nyx",
       "url": "https://github.com/chaotic-cx/nyx",
-      "rev": "a3134f62acd9f6708f9a5487d7594d54c2088b41",
+      "rev": "dc8f158e0b46a039f5dbcd3d4395ed69ceaef1b0",
       "ref": "nyxpkgs-unstable",
-      "hash": "sha256-ZAbVEPVvLiCHKm+W7kPTiTUtxMRjewWVeBSPG7ACayk=",
-      "lastModified": 1798030626,
+      "hash": "sha256-ENcQ22dtpr6s6vE/osQKPYX+6T01S3nnVhlVExdodNI=",
+      "lastModified": 1798055289,
       "follows": {
         "nixpkgs": "nixpkgs"
       },
       "fetch": {
         "kind": "tarball",
-        "url": "https://github.com/chaotic-cx/nyx/archive/a3134f62acd9f6708f9a5487d7594d54c2088b41.tar.gz",
-        "hash": "sha256-ZAbVEPVvLiCHKm+W7kPTiTUtxMRjewWVeBSPG7ACayk="
+        "url": "https://github.com/chaotic-cx/nyx/archive/dc8f158e0b46a039f5dbcd3d4395ed69ceaef1b0.tar.gz",
+        "hash": "sha256-ENcQ22dtpr6s6vE/osQKPYX+6T01S3nnVhlVExdodNI="
       }
     },
     "darwin": {
@@ -309,17 +309,17 @@
       "owner": "nix-community",
       "repo": "NUR",
       "url": "https://github.com/nix-community/NUR",
-      "rev": "5ec5ac239d2aade2d10680ba74fb21450181a4ec",
+      "rev": "332bc3853a28ae451bfe35636b972f214bb246a4",
       "ref": "HEAD",
-      "hash": "sha256-u84vbu5tXpNh5VcHog6k2HeAHCXmF67lauwaoEWc+eM=",
-      "lastModified": 1798056529,
+      "hash": "sha256-C58uFrUtZ1ydLzfCt7IxJUnjDWFwmc+zHX5H9hZJFwM=",
+      "lastModified": 1798057516,
       "follows": {
         "nixpkgs": "nixpkgs"
       },
       "fetch": {
         "kind": "tarball",
-        "url": "https://github.com/nix-community/NUR/archive/5ec5ac239d2aade2d10680ba74fb21450181a4ec.tar.gz",
-        "hash": "sha256-u84vbu5tXpNh5VcHog6k2HeAHCXmF67lauwaoEWc+eM="
+        "url": "https://github.com/nix-community/NUR/archive/332bc3853a28ae451bfe35636b972f214bb246a4.tar.gz",
+        "hash": "sha256-C58uFrUtZ1ydLzfCt7IxJUnjDWFwmc+zHX5H9hZJFwM="
       }
     },
     "pnix": {
