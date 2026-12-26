@@ -13,7 +13,19 @@ _: {
     flake = false;
   };
 
-  modules.homeManager.openclaw = { inputs, pkgs, ... }: {
+  modules.homeManager.openclaw = { inputs, pkgs, ... }: let
+    mcp-nixos = pkgs.mcp-nixos.override {
+      python3Packages = pkgs.python3Packages.overrideScope (final: prev: {
+        # TODO: Remove when https://github.com/NixOS/nixpkgs/issues/607352 is fixed.
+        fastmcp = prev.fastmcp.overrideAttrs (old: {
+          postPatch = (old.postPatch or "") + ''
+            substituteInPlace tests/server/auth/test_oauth_proxy_storage.py \
+              --replace-fail '"cimd_fetched_at": None,' '"cimd_fetched_at": None, "issuer": None,'
+          '';
+        });
+      });
+    };
+  in {
     imports = [ inputs.nix-openclaw.homeManagerModules.openclaw ];
 
     programs.openclaw = {
@@ -34,7 +46,7 @@ _: {
         agents.entries.main.newSessionPermissionMode = "guarded";
         memory.search.provider = "none";
         mcp.servers.nixos = {
-          command = "${pkgs.mcp-nixos}/bin/mcp-nixos";
+          command = "${mcp-nixos}/bin/mcp-nixos";
           supportsParallelToolCalls = true;
         };
         skills.load.extraDirs = [
