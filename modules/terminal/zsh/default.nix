@@ -7,7 +7,24 @@ in
   modules.nixos.zsh = zshOsPkg;
   modules.darwin.zsh = zshOsPkg;
 
-  modules.homeManager.zsh = { pkgs, lib, host, ... }: {
+  modules.homeManager.zsh = { pkgs, lib, host, ... }: let
+      # TODO: Remove once the pinned gitstatus libgit2 fork builds with Darwin Clang.
+      libgit2Patched = pkgs.gitstatus.romkatv_libgit2.overrideAttrs (old: {
+        postPatch = (old.postPatch or "") + ''
+          substituteInPlace src/config_file.c \
+            --replace-fail '__atomic_store(&entry->payload, &entries, __ATOMIC_RELAXED)' \
+                           '__atomic_store_n(&entry->payload, entries, __ATOMIC_RELAXED)'
+        '';
+      });
+      gitstatusPatched = pkgs.gitstatus.overrideAttrs (old: {
+        buildInputs = map (input:
+          if input == pkgs.gitstatus.romkatv_libgit2 then libgit2Patched else input
+        ) old.buildInputs;
+      });
+      powerlevel10k = if host.name == "stellyrtop" then
+        pkgs.zsh-powerlevel10k.override { gitstatus = gitstatusPatched; }
+      else pkgs.zsh-powerlevel10k;
+    in {
       home.file.".p10k.zsh".text = import ./_p10k.nix { inherit lib; };
 
       programs.zsh = {
@@ -58,7 +75,7 @@ in
         plugins = [
           {
             name = "powerlevel10k";
-            src = pkgs.zsh-powerlevel10k;
+            src = powerlevel10k;
             file = "share/zsh-powerlevel10k/powerlevel10k.zsh-theme";
           }
           {
