@@ -63,17 +63,17 @@
       "owner": "chaotic-cx",
       "repo": "nyx",
       "url": "https://github.com/chaotic-cx/nyx",
-      "rev": "e43eabf344d252c3f31f9d426b9c995020512ff8",
+      "rev": "b3780d61ce12ecad0e0c4afac9a7cf217989db3b",
       "ref": "nyxpkgs-unstable",
-      "hash": "sha256-UzZZIsjiqKsiOpcVw8NX3zKUlRxKSkEJklql6XtAy/o=",
-      "lastModified": 1798458574,
+      "hash": "sha256-320FS16XzlAHmHCQfiPv1U+KDdvf/Qt6lQJPc6QzWPU=",
+      "lastModified": 1798536289,
       "follows": {
         "nixpkgs": "nixpkgs"
       },
       "fetch": {
         "kind": "tarball",
-        "url": "https://github.com/chaotic-cx/nyx/archive/e43eabf344d252c3f31f9d426b9c995020512ff8.tar.gz",
-        "hash": "sha256-UzZZIsjiqKsiOpcVw8NX3zKUlRxKSkEJklql6XtAy/o="
+        "url": "https://github.com/chaotic-cx/nyx/archive/b3780d61ce12ecad0e0c4afac9a7cf217989db3b.tar.gz",
+        "hash": "sha256-320FS16XzlAHmHCQfiPv1U+KDdvf/Qt6lQJPc6QzWPU="
       }
     },
     "darwin": {
@@ -309,17 +309,17 @@
       "owner": "nix-community",
       "repo": "NUR",
       "url": "https://github.com/nix-community/NUR",
-      "rev": "981c8a72280176326f696b3f6fb074ea8a24eca2",
+      "rev": "981394509a1a7c738ff067e5f3fb4a1bd44b83ab",
       "ref": "HEAD",
-      "hash": "sha256-qSAJgzquwm6LEl97lTvakwQi/7vE60XZ6AQF89VTDXM=",
-      "lastModified": 1798519884,
+      "hash": "sha256-oggRm4DshLbYzOvHjC1klP8OJs03zy5sSMZiiAsONVg=",
+      "lastModified": 1798537812,
       "follows": {
         "nixpkgs": "nixpkgs"
       },
       "fetch": {
         "kind": "tarball",
-        "url": "https://github.com/nix-community/NUR/archive/981c8a72280176326f696b3f6fb074ea8a24eca2.tar.gz",
-        "hash": "sha256-qSAJgzquwm6LEl97lTvakwQi/7vE60XZ6AQF89VTDXM="
+        "url": "https://github.com/nix-community/NUR/archive/981394509a1a7c738ff067e5f3fb4a1bd44b83ab.tar.gz",
+        "hash": "sha256-oggRm4DshLbYzOvHjC1klP8OJs03zy5sSMZiiAsONVg="
       }
     },
     "pnix": {
@@ -380,17 +380,17 @@
       "owner": "sonorahq",
       "repo": "sonora",
       "url": "https://github.com/sonorahq/sonora",
-      "rev": "10991f5b39f057b9a1de47bd7e6845c2cf6466b9",
+      "rev": "f0eb5ecaa9ef93956735d502e002477246933cd3",
       "ref": "HEAD",
-      "hash": "sha256-9zhUeTaibn6+Q7QNbE6hNu3lFqZUNwTIyWSmHFXUmmU=",
-      "lastModified": 1798519999,
+      "hash": "sha256-K3Hprqeg4edX3XrVYm6uFirhqBPr957OIwCbuGwqxmc=",
+      "lastModified": 1798521661,
       "follows": {
         "nixpkgs": "nixpkgs"
       },
       "fetch": {
         "kind": "tarball",
-        "url": "https://github.com/sonorahq/sonora/archive/10991f5b39f057b9a1de47bd7e6845c2cf6466b9.tar.gz",
-        "hash": "sha256-9zhUeTaibn6+Q7QNbE6hNu3lFqZUNwTIyWSmHFXUmmU="
+        "url": "https://github.com/sonorahq/sonora/archive/f0eb5ecaa9ef93956735d502e002477246933cd3.tar.gz",
+        "hash": "sha256-K3Hprqeg4edX3XrVYm6uFirhqBPr957OIwCbuGwqxmc="
       }
     },
     "treefmt-nix": {
