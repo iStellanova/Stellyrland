@@ -8,6 +8,7 @@
       recipients = [ "stellanova" "stellyrland" ];
       owner = "stellanova";
       mode = "0600";
+      trimTrailingNewline = false;
       path = "/run/secrets/stellacode";
     };
 
