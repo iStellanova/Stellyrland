@@ -18,6 +18,7 @@
 
   modules.nixos.stellyrland.host = {
     system.stateVersion = "25.11";
+    pollen.custom = true;
     imports = with self.modules.nixos; [
       # Base
       base
@@ -32,9 +33,7 @@
       # Desktop
       easyeffects
       fonts
-      umbriel
-      noctalia-greeter
-      noctalia
+      pollen
       pipewire
       pipewire-lowlatency
       catppuccin

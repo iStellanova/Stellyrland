@@ -18,7 +18,7 @@ in
     "Mod+Q" = "spawn kitty";
     "Mod+E" = "spawn luciole";
     "Mod+B" = "spawn zen-beta";
-    "Mod+Shift+L" = "spawn noctalia msg lock";
+    "Mod+Shift+L" = "session-lock";
     "Mod+C" = "window-close";
     "Alt+F4" = "window-close";
     "Mod+Z" = "window-toggle-floating";
@@ -38,12 +38,11 @@ in
     "Mod+Shift+S" = "window-move-to-scratchpad";
     "Mod+Shift+Space" = "scratchpad-toggle";
     "Mod+Shift+W" = "window-restore-from-scratchpad";
-    "Mod+Alt+R" =
-      "spawn systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP DISPLAY && systemctl --user restart noctalia";
-    "Mod+Shift+Tab" = "spawn noctalia msg panel-toggle wallpaper";
-    "Mod+Shift+X" = "spawn noctalia msg panel-toggle session";
-    "Print" = "spawn noctalia msg screenshot-region";
-    "Shift+Print" = "spawn noctalia msg screenshot-fullscreen";
+    "Mod+Alt+R" = "spawn pollen-session --restart-desktop";
+    "Mod+Shift+Tab" = "spawn pollen-msg panel-toggle wallpaper";
+    "Mod+Shift+X" = "spawn pollen-msg panel-toggle session";
+    "Print" = "spawn pollen-msg screenshot-region";
+    "Shift+Print" = "spawn pollen-msg screenshot-output";
     "Mod+Shift+R" = "spawn pkill -SIGUSR1 gpu-screen-rec";
     "Mod" = "overview-toggle";
     "Mod+Space" = "workspace-set-layout toggle";

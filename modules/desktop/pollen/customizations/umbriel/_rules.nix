@@ -23,18 +23,11 @@ in
       ++ [
         {
           blur = true;
-          opacity = 0.85;
+          opacity = 0.9;
         }
         (floatRule "(zenity|xdg-desktop-portal|qalculate-gtk|org\\.pulseaudio\\.pavucontrol)")
         (floatRule "(Emulator)")
-        (sizedFloatRule "(dev\\.noctalia\\.Noctalia)" [
-          1020
-          900
-        ])
-        (sizedFloatRule "(dev\\.noctalia\\.UmbrielSharePicker)" [
-          800
-          600
-        ])
+        (sizedFloatRule "(dev\\.noctalia\\.UmbrielSharePicker)" [ 800 600 ])
         (sizedFloatRule "(dev\\.lemmy\\.swash)" [
           1000
           900
@@ -73,13 +66,5 @@ in
         }
       ];
 
-    layer_rule = [
-      {
-        match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$";
-        blur = true;
-        blur_ignore_alpha = 0.5;
-        blur_popups = true;
-      }
-    ];
   };
 }

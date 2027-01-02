@@ -338,6 +338,25 @@
         "hash": "sha256-4nYaUN1ItxSfncBiaiC1VO7OCjdd2qW8A0yFHRWZ7QQ="
       }
     },
+    "pollen": {
+      "type": "github",
+      "host": "github.com",
+      "owner": "noctalia-dev",
+      "repo": "pollen",
+      "url": "https://github.com/noctalia-dev/pollen",
+      "rev": "9eb1a0bcc6606162fe9230592fecb72367966f66",
+      "ref": "HEAD",
+      "hash": "sha256-0/hdy+SUGtxBJ3gcRB8X3C1CH3z+eR1mycUD9cr1tkM=",
+      "lastModified": 1798842518,
+      "follows": {
+        "nixpkgs": "nixpkgs"
+      },
+      "fetch": {
+        "kind": "tarball",
+        "url": "https://github.com/noctalia-dev/pollen/archive/9eb1a0bcc6606162fe9230592fecb72367966f66.tar.gz",
+        "hash": "sha256-0/hdy+SUGtxBJ3gcRB8X3C1CH3z+eR1mycUD9cr1tkM="
+      }
+    },
     "ponytail": {
       "type": "github",
       "host": "github.com",
@@ -410,25 +429,6 @@
         "kind": "tarball",
         "url": "https://github.com/numtide/treefmt-nix/archive/92832c14a6cf82a569141f2b3399acf114c16d33.tar.gz",
         "hash": "sha256-/fq1kkwCDiBaVTppsQ7Ql3ksjweIrF8PG2Phs+OlS7c="
-      }
-    },
-    "umbriel": {
-      "type": "github",
-      "host": "github.com",
-      "owner": "noctalia-dev",
-      "repo": "umbriel",
-      "url": "https://github.com/noctalia-dev/umbriel",
-      "rev": "89aa49b28e6d9b8744a72d83717bf0ae1634a117",
-      "ref": "HEAD",
-      "hash": "sha256-CmEHgIuIhv8qxyovsHwpTJLAPTxonWqnaisK0VWPUEY=",
-      "lastModified": 1798736571,
-      "follows": {
-        "nixpkgs": "nixpkgs"
-      },
-      "fetch": {
-        "kind": "tarball",
-        "url": "https://github.com/noctalia-dev/umbriel/archive/89aa49b28e6d9b8744a72d83717bf0ae1634a117.tar.gz",
-        "hash": "sha256-CmEHgIuIhv8qxyovsHwpTJLAPTxonWqnaisK0VWPUEY="
       }
     },
     "zen-browser": {

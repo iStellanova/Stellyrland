@@ -141,7 +141,7 @@ flowchart TD
 - **Shell:** Zsh
 - **Editor:** Emacs
 - **Terminal:** Kitty
-- **Bar/Shell:** Noctalia
+- **Desktop/Bar:** Pollen
 
 ## ⚠️ AI Disclaimer
 

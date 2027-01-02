@@ -4,12 +4,6 @@
     gaming.hdr.enable = host.features.hdr;
 
     umbriel = {
-      wallpaperEngine = {
-        steamLibrary = "/ExtraDisk";
-        workshopId = "3258032485";
-        screenRoots = host.monitorPriority;
-      };
-
       outputs = {
         "DP-2" = {
           mode = "3440x1440@175";
@@ -19,6 +13,8 @@
           ];
           scale = 1;
           hdr = "on";
+          bit_depth = 10;
+          color_profile = "edid";
           sdr_white = 203;
           workspaces = 7;
         };
@@ -29,7 +25,9 @@
             0
           ];
           scale = 1;
-          hdr = "auto";
+          hdr = "on";
+          bit_depth = 10;
+          color_profile = "edid";
           transform = "90";
           workspaces = 7;
         };

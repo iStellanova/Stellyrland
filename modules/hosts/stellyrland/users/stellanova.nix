@@ -44,8 +44,6 @@
 
         # Umbriel Desktop
         easyeffects
-        umbriel
-        noctalia
         openrgb
         catppuccin
 
