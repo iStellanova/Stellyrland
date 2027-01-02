@@ -7,7 +7,6 @@
 
   modules.nixos.luciole = { inputs, pkgs, ... }: {
     environment.systemPackages = with pkgs; [
-      file-roller
       evince
     ];
 
