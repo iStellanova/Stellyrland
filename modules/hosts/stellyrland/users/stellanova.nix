@@ -42,6 +42,10 @@
         fastfetch
         cursor
 
+        # Local Pollen and Umbriel desktop customizations
+        pollen
+        umbriel
+
         # Umbriel Desktop
         easyeffects
         openrgb
