@@ -1,6 +1,6 @@
 # Opt-in Home Manager customization; the base Umbriel module supplies the program.
 {
-  modules.homeManager.pollen-umbriel-customizations = {
+  modules.homeManager.umbriel = {
     imports = [
       ./_animations.nix
       ./_config.nix

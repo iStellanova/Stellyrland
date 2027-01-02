@@ -7,9 +7,8 @@
       };
     workspaces.back_and_forth = true;
     appearance = {
-      corner_radius = 12;
       drag_opacity = 1.0;
-      title_bar = { mode = "off"; button_position = "left"; };
+      title_bar.mode = "off";
       blur = {
         optimized = false;
         radius = 12;

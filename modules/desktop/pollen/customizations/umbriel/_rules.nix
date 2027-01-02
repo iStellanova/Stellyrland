@@ -1,6 +1,5 @@
-{ lib, host, osConfig, ... }:
+{ lib, host, ... }:
 let
-  outputs = osConfig.desktop.umbriel.outputs;
   xwayland = pattern: "^(\\[Xwayland\\] )?${pattern}$";
   appRule = pattern: { match.app_id = xwayland pattern; };
   floatRule = pattern: (appRule pattern) // { default_floating = true; };
@@ -17,7 +16,7 @@ in
 {
   programs.umbriel.settings = {
     window_rule =
-      lib.optional (outputs != { } && (host.monitorPriority or [ ]) != [ ]) {
+      lib.optional ((host.monitorPriority or [ ]) != [ ]) {
         default_output = lib.elemAt (host.monitorPriority or [ ]) 0;
       }
       ++ [
@@ -27,7 +26,10 @@ in
         }
         (floatRule "(zenity|xdg-desktop-portal|qalculate-gtk|org\\.pulseaudio\\.pavucontrol)")
         (floatRule "(Emulator)")
-        (sizedFloatRule "(dev\\.noctalia\\.UmbrielSharePicker)" [ 800 600 ])
+        (sizedFloatRule "(dev\\.noctalia\\.UmbrielSharePicker)" [
+          800
+          600
+        ])
         (sizedFloatRule "(dev\\.lemmy\\.swash)" [
           1000
           900

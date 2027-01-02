@@ -1,5 +1,12 @@
-{ lib, primary, secondary, picture, ... }:
+{ host, lib, ... }:
+let
+  monitors = host.monitorPriority or [ ];
+  primary = if monitors == [ ] then "" else builtins.head monitors;
+  secondary = if lib.length monitors < 2 then "" else builtins.elemAt monitors 1;
+  picture = name: "${host.homeDir}/Pictures/${name}";
+in
 {
+  programs.pollen.settings = {
         bar = {
           bottom.enabled = false;
           default = {
@@ -27,4 +34,5 @@
             };
           };
         };
+  };
 }

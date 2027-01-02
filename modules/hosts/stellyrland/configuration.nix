@@ -18,7 +18,10 @@
 
   modules.nixos.stellyrland.host = {
     system.stateVersion = "25.11";
-    pollen.custom = true;
+    home-manager.users.stellanova.imports = with self.modules.homeManager; [
+      pollen
+      umbriel
+    ];
     imports = with self.modules.nixos; [
       # Base
       base
