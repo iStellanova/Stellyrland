@@ -41,7 +41,6 @@
       pipewire-lowlatency
       catppuccin
       openrgb
-      luciole
       
       # Boot & Hardware & Storage
       lanzaboote

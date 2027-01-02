@@ -1,10 +1,11 @@
 {
-  modules.nixos.luciole = { inputs, lib, pkgs, ... }: {
-    nix.settings = {
-      extra-substituters = [ "https://noctalia.cachix.org" ];
-      extra-trusted-public-keys = [ "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4=" ];
-    };
+  pins.pollen = {
+    type = "github";
+    url = "https://github.com/noctalia-dev/pollen";
+    follows.nixpkgs = "nixpkgs";
+  };
 
+  modules.nixos.luciole = { inputs, pkgs, ... }: {
     environment.systemPackages = with pkgs; [
       file-roller
       evince
@@ -12,11 +13,11 @@
 
     services.gvfs.enable = true;
 
-    xdg.portal.extraPortals = [ inputs.luciole.packages.${pkgs.stdenv.hostPlatform.system}.default ];
+    xdg.portal.extraPortals = [ inputs.pollen.packages.${pkgs.stdenv.hostPlatform.system}.luciole ];
   };
 
   modules.homeManager.luciole = { inputs, host, lib, pkgs, ... }: {
-    imports = [ inputs.luciole.homeModules.default ];
+    imports = [ inputs.pollen.homeModules.luciole ];
 
     programs.luciole.enable = true;
 
