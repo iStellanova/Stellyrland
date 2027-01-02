@@ -44,7 +44,7 @@ in
     "Mod+Shift+X" = once "spawn pollen-msg panel-toggle session";
     "Print" = once "spawn pollen-msg screenshot-region";
     "Shift+Print" = once "spawn pollen-msg screenshot-output";
-    "Mod+Shift+R" = once "spawn pkill -SIGUSR1 gpu-screen-rec";
+    "Mod+Shift+R" = once "spawn pollen-msg replay-save";
     "Mod" = "overview-toggle";
     "Mod+Space" = once "workspace-set-layout toggle";
     "Mod+Left" = "workspace-previous";

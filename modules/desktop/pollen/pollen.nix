@@ -23,6 +23,8 @@
         pollen.pollen-session
         pollen.pollen-desktop
         pollen.pollen-settings
+        # Pollen's screen-replay feature uses GPU Screen Recorder as its backend.
+        pkgs.gpu-screen-recorder
         pkgs.wl-clipboard
         pkgs.udiskie
       ];

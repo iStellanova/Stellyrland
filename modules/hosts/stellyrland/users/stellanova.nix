@@ -57,7 +57,6 @@
 
         # AV / Media
         cava
-        gsr
         media
         background-sounds
 
